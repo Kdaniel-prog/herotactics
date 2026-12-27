@@ -10,7 +10,7 @@ Questions, bugs or a purchase that did not arrive: zzpastaa@gmail.com. Bought so
 
 Last updated: 26 December 2026. Responsible: Daniel Kiszel, zzpastaa@gmail.com.
 
-**The game itself.** There is no account. Your progress and settings are stored on your device, and we do not receive them.
+**The game itself.** There is no account. Your progress and settings are stored on your device, and we do not receive them. If you use iCloud, your progress is also kept in your own iCloud. We cannot see it.
 
 **Ads.** The free version shows ads from Google AdMob. For this, Google may collect device identifiers, approximate location derived from your IP address, how you interact with ads and the app, and crash and performance data. Google uses it to show and measure ads, for analytics and to prevent abuse. See [how Google uses this data](https://policies.google.com/technologies/partner-sites).
 
@@ -20,7 +20,7 @@ Last updated: 26 December 2026. Responsible: Daniel Kiszel, zzpastaa@gmail.com.
 
 **Children.** The game is not directed at children under 13.
 
-**Your rights.** You can ask us about your data, or complain to your data protection authority. Because we hold no data that identifies you, requests about ad data are best sent to Google. Deleting the game deletes the progress stored on the device, unless a device backup keeps it.
+**Your rights.** You can ask us about your data, or complain to your data protection authority. Because we hold no data that identifies you, requests about ad data are best sent to Google. Deleting the game deletes the progress stored on the device, unless a device backup keeps it. The copy in your iCloud stays. You can remove the progress by deleting the save in the game first.
 
 If this policy changes, the new version appears on this page.
 
@@ -32,7 +32,7 @@ Kérdés, hiba vagy meg nem érkezett vásárlás: zzpastaa@gmail.com. Új kész
 
 Frissítve: 2026. december 26. Felelős: Kiszel Dániel, zzpastaa@gmail.com.
 
-**A játék.** Nincs felhasználói fiók. Az állásod és a beállításaid a készülékeden maradnak, mi nem kapjuk meg.
+**A játék.** Nincs felhasználói fiók. Az állásod és a beállításaid a készülékeden maradnak, mi nem kapjuk meg. Ha használsz iCloudot, a haladásod a saját iCloudodban is megmarad. Mi nem látjuk.
 
 **Reklám.** Az ingyenes változat a Google AdMob reklámjait mutatja. Ehhez a Google eszközazonosítót, az IP-címből becsült hozzávetőleges helyet, a reklámok és az alkalmazás használatát, valamint hiba- és teljesítményadatokat gyűjthet. Ezeket reklámok megjelenítésére és mérésére, elemzésre és visszaélések megelőzésére használja. [Bővebben a Google oldalán](https://policies.google.com/technologies/partner-sites?hl=hu).
 
@@ -42,4 +42,4 @@ Frissítve: 2026. december 26. Felelős: Kiszel Dániel, zzpastaa@gmail.com.
 
 **Gyerekek.** A játék nem 13 év alatti gyerekeknek készült.
 
-**Jogaid.** Kérdezhetsz az adataidról, és panaszt tehetsz az adatvédelmi hatóságnál (Magyarországon a NAIH). Téged azonosító adatot nem tárolunk, ezért a reklámadatokkal kapcsolatos kérést a Google-nek érdemes küldeni. A játék törlésével a készüléken tárolt állás is törlődik, hacsak egy biztonsági mentés meg nem őrzi.
+**Jogaid.** Kérdezhetsz az adataidról, és panaszt tehetsz az adatvédelmi hatóságnál (Magyarországon a NAIH). Téged azonosító adatot nem tárolunk, ezért a reklámadatokkal kapcsolatos kérést a Google-nek érdemes küldeni. A játék törlésével a készüléken tárolt állás is törlődik, hacsak egy biztonsági mentés meg nem őrzi. Az iCloudodban lévő másolat megmarad. A haladást úgy törölheted, ha előbb a játékban törlöd a mentést.
